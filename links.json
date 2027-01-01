@@ -1,0 +1,32 @@
+{
+  "note": "Paste each product's checkout URL (https://...) to activate its Buy button. Leave an empty string to keep the 'Checkout link not configured yet' state. If you open the site via file:// after editing this file, also run: node build-embed.mjs",
+  "links": {
+    "freelance-income-tax-tracker": {
+      "checkoutUrl": ""
+    },
+    "home-inventory-tracker": {
+      "checkoutUrl": ""
+    },
+    "client-project-tracker": {
+      "checkoutUrl": ""
+    },
+    "paycheck-budget-tracker": {
+      "checkoutUrl": ""
+    },
+    "job-application-tracker": {
+      "checkoutUrl": ""
+    },
+    "short-term-rental-host-tracker": {
+      "checkoutUrl": ""
+    },
+    "teacher-gradebook-tracker": {
+      "checkoutUrl": ""
+    },
+    "wedding-budget-tracker": {
+      "checkoutUrl": ""
+    },
+    "etsy-seller-finance-tracker": {
+      "checkoutUrl": ""
+    }
+  }
+}
