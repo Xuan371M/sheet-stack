@@ -671,34 +671,34 @@
     ]
   };
   const FALLBACK_LINKS = {
-    "note": "Paste each product's checkout URL (https://...) to activate its Buy button. Leave an empty string to keep the 'Checkout link not configured yet' state. If you open the site via file:// after editing this file, also run: node build-embed.mjs",
+    "note": "Each product's checkout URL (Stripe-hosted payment link). Checkout is live: after payment Stripe shows the download link and ZIP password on its confirmation page and in the receipt email. Opened over http(s), the site reads this file directly; build-embed.mjs copies it into app.js for file:// use.",
     "links": {
       "freelance-income-tax-tracker": {
-        "checkoutUrl": ""
+        "checkoutUrl": "https://buy.stripe.com/5kQfZi73j4R7eRSgMw3ZK02"
       },
       "home-inventory-tracker": {
-        "checkoutUrl": ""
+        "checkoutUrl": "https://buy.stripe.com/7sYaEY3R74R739absc3ZK03"
       },
       "client-project-tracker": {
-        "checkoutUrl": ""
+        "checkoutUrl": "https://buy.stripe.com/fZu14o9brbfvcJKao83ZK04"
       },
       "paycheck-budget-tracker": {
-        "checkoutUrl": ""
+        "checkoutUrl": "https://buy.stripe.com/bJecN64VberH4debsc3ZK0e"
       },
       "job-application-tracker": {
-        "checkoutUrl": ""
+        "checkoutUrl": "https://buy.stripe.com/aFa8wQdrH5Vb4de8g03ZK0f"
       },
       "short-term-rental-host-tracker": {
-        "checkoutUrl": ""
+        "checkoutUrl": "https://buy.stripe.com/dRm6oIfzP2IZaBCbsc3ZK0m"
       },
       "teacher-gradebook-tracker": {
-        "checkoutUrl": ""
+        "checkoutUrl": "https://buy.stripe.com/8x25kEafv6Zf9xydAk3ZK0p"
       },
       "wedding-budget-tracker": {
-        "checkoutUrl": ""
+        "checkoutUrl": "https://buy.stripe.com/aFa4gA5Zfcjz8tufIs3ZK10"
       },
       "etsy-seller-finance-tracker": {
-        "checkoutUrl": ""
+        "checkoutUrl": "https://buy.stripe.com/8x23cw3R70ARbFG3ZK3ZK11"
       }
     }
   };
